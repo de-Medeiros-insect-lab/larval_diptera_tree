@@ -526,7 +526,7 @@ spec="Alignment">
 
     <map name="OneOnX" >beast.base.inference.distribution.OneOnX</map>
 
-    <run id="mcmc" spec="MCMC" chainLength="1000000000" numInitializationAttempts="1000" storeEvery="10000000">
+    <run id="mcmc" spec="MCMC" chainLength="2000000000" numInitializationAttempts="1000" storeEvery="10000000">
         <state id="state" spec="State" storeEvery="5000">
             <tree id="Tree.t:mito_nonprotcoding" spec="beast.base.evolution.tree.Tree" name="stateNode">
                 <taxonset id="TaxonSet.mito_nonprotcoding" spec="TaxonSet">
